@@ -39,3 +39,8 @@ To test a local binary:
 ```sh
 ELEVENLABS_BIN=/path/to/elevenlabs python3 repro.py
 ```
+
+## Links
+
+- Issue (fork): https://github.com/Hebilicious/cli/issues/1
+- Fix PR (fork): https://github.com/Hebilicious/cli/pull/2
