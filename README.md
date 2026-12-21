@@ -42,5 +42,5 @@ ELEVENLABS_BIN=/path/to/elevenlabs python3 repro.py
 
 ## Links
 
-- Issue (fork): https://github.com/Hebilicious/elevenlabs-cli/issues/1
-- Fix PR (fork): https://github.com/Hebilicious/elevenlabs-cli/pull/2
+- Upstream issue: https://github.com/elevenlabs/cli/issues/221
+- Upstream PR: https://github.com/elevenlabs/cli/pull/244
